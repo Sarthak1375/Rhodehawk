@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
+  <meta name="viewport" content="width=1024">
+
+  <title>Golden Aid – Accident Alert System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🚨 Golden Aid</div>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it Works</a>
+      <a href="#pricing">Plans</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Smart <span class="highlight">Accident Alert</span> & SOS System</h1>
+      <p>Reduce emergency response time with automatic crash detection, instant SMS/calls, and optional GPS location sharing.</p>
+      <a href="#demo" class="btn">Watch Demo</a>
+      <a href="#features" class="btn-outline">Explore Features</a>
+      <p class="dev">Developed by <b>Sarthak Shukla</b></p>
+    </div>
+    <div id="particles-js"></div>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+  particlesJS("particles-js", {
+    "particles": {
+      "number": { "value": 80 },
+      "size": { "value": 3 },
+      "move": { "speed": 1 },
+      "line_linked": { "enable": true }
+    }
+  });
+</script>
+
+    
+    <!-- Alert Box -->
+    <div style="max-width: 400px; margin: 140px 0 40px 60px; background-color: #2c3e50; color: #f0f0f0; border-radius: 15px; padding: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.3); font-family: 'Arial', sans-serif;">
+      <!-- Header -->
+      <div style="background-color: #1a73e8; padding: 10px 15px; border-radius: 10px; text-align: center; font-weight: bold; margin-bottom: 15px;">
+        GOLDEN AID ALERT
+      </div>
+      <!-- Alert messages -->
+      <p style="margin: 10px 0;">🚨 Accident detected. SOS sent to parents & hospital.</p>
+      <p style="margin: 10px 0;">📍 Location shared: 28.6139, 77.2090</p>
+      <p style="margin: 10px 0;">📞 Calling: Parents, Hospital…</p>
+      <!-- Bottom icons -->
+      <div style="display: flex; justify-content: space-around; margin-top: 15px;">
+        <span style="font-size: 20px;">📍</span>
+        <span style="font-size: 20px;">📞</span>
+        <span style="font-size: 20px;">🆘</span>
+        <span style="font-size: 20px;">⚙️</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section id="problem" class="section">
+    <h2 style="color: #1abc9c;">The Problem</h2>
+    <p>Delayed medical response during the golden hour increases fatalities after road accidents. Many incidents go unreported or help arrives late.</p>
+    <ul>
+      <li>Victims often cannot place a call due to injury.</li>
+      <li>Lack of location slows down ambulances.</li>
+      <li>Family members remain unaware of incidents.</li>
+    </ul>
+  </section>
+
+  <!-- Solution -->
+  <section id="solution" class="section">
+    <h2 style="color: #1abc9c;">Solution Overview</h2>
+    <p>Golden Aid is a compact device powered by Arduino UNO and SIM800 GSM. It auto-detects incidents or uses SOS button to alert emergency contacts.</p>
+    <div class="grid">
+      <div class="card">🔔 <h3>Instant SOS</h3><p>Manual SOS button triggers alerts immediately.</p></div>
+      <div class="card">📡 <h3>Automatic Alerts</h3><p>Optional sensors detect crashes and trigger alerts.</p></div>
+      <div class="card">🗺️ <h3>GPS Location</h3><p>Shares live coordinates & Google Maps link.</p></div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section" style="padding: 50px 20px;">
+    <h2 style="text-align: left; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 32px; font-weight: 700; color: #1abc9c; margin-bottom: 30px;">
+      Features
+    </h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 900px; margin: 0 auto;">
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>🔔 Instant SOS</h3>
+        <p>Press the SOS button to immediately alert your emergency contacts with SMS and calls.</p>
+      </div>
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>📡 Automatic Crash Detection</h3>
+        <p>Built-in sensors detect accidents automatically and trigger alerts even if you are unable to call.</p>
+      </div>
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>🗺️ GPS Location</h3>
+        <p>Automatically share live coordinates and Google Maps link to emergency contacts for faster assistance.</p>
+      </div>
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>📞 Emergency Call</h3>
+        <p>Automatically calls your selected contacts or hospital, ensuring immediate response after an accident.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section" style="padding: 50px 20px;">
+    <h2 style="color: #1abc9c;">How It Works</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 900px; margin: 0 auto;">
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>🔔 Instant SOS</h3>
+        <p>Press the SOS button to immediately alert your emergency contacts with SMS and calls.</p>
+      </div>
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>📡 Automatic Crash Detection</h3>
+        <p>Built-in sensors detect accidents automatically and trigger alerts even if you are unable to call.</p>
+      </div>
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>🗺️ GPS Location</h3>
+        <p>Automatically share live coordinates and Google Maps link to emergency contacts for faster assistance.</p>
+      </div>
+      <div style="flex: 1 1 250px; background-color: #2c3e50; padding: 25px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); text-align: center; color: #f0f0f0; font-family: 'Arial', sans-serif;">
+        <h3>📞 Emergency Call</h3>
+        <p>Automatically calls your selected contacts or hospital, ensuring immediate response after an accident.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo -->
+  <section id="demo" class="section" style="padding: 50px 20px;">
+    <h2 style="text-align: left; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 32px; font-weight: 700; color: #1abc9c; margin-bottom: 30px;">
+      Product Demo
+    </h2>
+    <iframe 
+      width="800" 
+      height="450" 
+      src="https://www.youtube.com/embed/Ua75z8jM7tk" 
+      title="Golden Aid Demo Video" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+      allowfullscreen
+      style="display:block; margin: 0 auto; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.3);">
+    </iframe>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <h2 style="color: #1abc9c;">Plans</h2>
+    <div class="grid">
+      <!-- <div class="card"><h3>Basic</h3><p>₹0 – Open-source DIY</p><ul><li>Arduino + SIM800 code</li><li>Manual SOS alerts</li></ul></div> -->
+      <div class="card" style="color: #ffffff;">
+        <h3>Standard</h3>
+        <p>₹7,999 – Prototype Kit</p>
+        <ul>
+          <li>SMS + Call</li>
+          <li>GPS & cloud dashboard</li>
+          <li>Custom integrations</li>
+        </ul>
+      </div>
+      <!-- <div class="card"><h3>Pro</h3><p>Contact – Fleet & OEM</p><ul><li>GPS & cloud dashboard</li><li>Custom integrations</li></ul></div> -->
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section" style="display: flex; justify-content: center; padding: 40px 20px;">
+    <div style="background-color: #2c3e50; padding: 30px 40px; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.3); max-width: 500px; width: 100%; text-align: center;">
+      <h2 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  color: #1abc9c; margin-bottom: 20px;">Contact Us</h2>
+      <p style="font-family: 'Arial', sans-serif; color: #bdc3c7; font-size: 16px; margin-bottom: 20px;">
+        Have any doubts or questions about <b>Golden Aid</b>? Email me directly:
+      </p>
+      <a href="mailto:rhodehawkcommunity@gmail.com" 
+         style="display: inline-block; background-color: #3498db; color: #ffffff; font-family: 'Arial', sans-serif; font-size: 16px; padding: 12px 25px; border-radius: 8px; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: all 0.3s ease;">
+        rhodehawkcommunity@gmail.com
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Golden Aid. Developed by Sarthak Shukla.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
